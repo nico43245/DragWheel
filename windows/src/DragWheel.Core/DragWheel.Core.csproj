@@ -6,15 +6,15 @@
 
   <ItemGroup>
     <!-- Images: PNG, JPEG, WebP, HEIC, AVIF, GIF, BMP, TIFF (Apache-2.0) -->
-    <PackageReference Include="Magick.NET-Q8-x64" Version="15.0.0" />
+    <PackageReference Include="Magick.NET-Q8-x64" Version="15.1.1" />
     <!-- PDF writing, merging, splitting. Stay on 6.2.x: it is MIT; 6.5+ switched to AGPL-3.0. -->
     <PackageReference Include="PDFsharp-MigraDoc" Version="6.2.4" />
     <!-- PDF text extraction (Apache-2.0) -->
     <PackageReference Include="PdfPig" Version="0.1.16" />
     <!-- On-device background removal with the U²-Net model (MIT) -->
-    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.31.0" />
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.32.0" />
     <!-- Pin past the vulnerable 8.0.1 that PDFsharp pulls in transitively. -->
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
